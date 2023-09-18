@@ -69,8 +69,7 @@ Firstly, you need to import [FxxkGML_GM_API.gml](https://github.com/WheatBox/Fxx
 
 ---
 
-### 获取 DLL 内使用的 FxxkGML 版本
-### Get FxxkGML version used in the DLL
+### 获取 DLL 内使用的 FxxkGML 版本 | Get FxxkGML version used in the DLL
 
 	// 需要已经执行过 FxxkGML_Init(_dll_filename);
 	// Need to have already executed FxxkGML_Init(_dll_filename);
@@ -98,8 +97,7 @@ For example, 1.0.2 version will returns:
 
 ---
 
-### 获取当前 FxxkGML_GM_API.gml 的版本
-### Get the version of current FxxkGML_GM_API.gml
+### 获取当前 FxxkGML_GM_API.gml 的版本 | Get the version of current FxxkGML_GM_API.gml
 
 这有三个宏用以表示版本号
 
